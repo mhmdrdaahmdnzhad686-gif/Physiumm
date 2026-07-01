@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Brake Physics Lab</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+
+<!-- صفحه بازی -->
+
+<div class="game" id="gamePage">
+
+
+<div class="hud">
+
+<div>
+سرعت
+<br>
+<b id="speed">0</b>
+km/h
+</div>
+
+
+<div>
+فاصله
+<br>
+<b id="distance">100</b>
+m
+</div>
+
+
+<div>
+زمان
+<br>
+<b id="time">0</b>
+s
+</div>
+
+
+</div>
+
+
+
+<div id="car">
+
+<img 
+class="body"
+src="images/car-body.png">
+
+
+<img 
+id="wheelFront"
+class="wheel front"
+src="images/wheel-front.png">
+
+
+<img 
+id="wheelBack"
+class="wheel back"
+src="images/wheel-back.png">
+
+
+</div>
+
+<img id="truck" src="images/truck.png">
+
+
+
+
+
+<div class="panel">
+
+
+سرعت:
+
+<input id="v0" value="90">
+
+
+<select id="speedUnit">
+
+<option value="kmh">
+km/h
+</option>
+
+
+<option value="ms">
+m/s
+</option>
+
+</select>
+
+
+
+<br><br>
+
+
+شتاب ترمز:
+
+<input id="a" value="-5">
+
+
+
+<br><br>
+
+
+فاصله:
+
+<input id="d" value="100">
+
+
+
+<br><br>
+
+
+<button onclick="startGame()">
+شروع آزمایش 🚗
+</button>
+
+
+
+</div>
+
+
+
+
+<h2 id="result">
+آماده
+</h2>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- صفحه تحلیل -->
+
+
+<div id="analysisPage" style="display:none">
+
+
+<h1>
+📊 تحلیل آزمایش فیزیک
+</h1>
+
+
+<div id="info"></div>
+
+
+
+
+
+
+<button onclick="location.reload()">
+
+آزمایش جدید
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="main.js"></script>
+
+
+</body>
+
+</html>
